@@ -1,0 +1,192 @@
+{
+  "as_of": "2026-05-01",
+  "rows": [
+    {
+      "line": 1,
+      "building": "A",
+      "unit": "101",
+      "status": "occupied",
+      "market_cents": 270000,
+      "lease_cents": null,
+      "adjustment_cents": 0,
+      "start": "2025-10-22",
+      "end": "2026-10-21"
+    },
+    {
+      "line": 2,
+      "building": "B",
+      "unit": "102",
+      "status": "occupied",
+      "market_cents": 240000,
+      "lease_cents": 240000,
+      "adjustment_cents": 0,
+      "start": "2026-03-25",
+      "end": "2027-03-24"
+    },
+    {
+      "line": 3,
+      "building": "A",
+      "unit": "103",
+      "status": "occupied",
+      "market_cents": 240000,
+      "lease_cents": 0,
+      "adjustment_cents": 0,
+      "start": "2026-04-21",
+      "end": "2027-04-20"
+    },
+    {
+      "line": 4,
+      "building": "B",
+      "unit": "104",
+      "status": "occupied",
+      "market_cents": 190000,
+      "lease_cents": 175000,
+      "adjustment_cents": 0,
+      "start": "2025-12-31",
+      "end": "2026-12-30"
+    },
+    {
+      "line": 5,
+      "building": "A",
+      "unit": "105",
+      "status": "vacant",
+      "market_cents": 310000,
+      "lease_cents": null,
+      "adjustment_cents": 0,
+      "start": null,
+      "end": null
+    },
+    {
+      "line": 6,
+      "building": "B",
+      "unit": "106",
+      "status": "notice",
+      "market_cents": 120000,
+      "lease_cents": 117500,
+      "adjustment_cents": 0,
+      "start": "2025-12-24",
+      "end": "2026-12-23"
+    },
+    {
+      "line": 7,
+      "building": "A",
+      "unit": "107",
+      "status": "notice",
+      "market_cents": 180000,
+      "lease_cents": 157500,
+      "adjustment_cents": 0,
+      "start": "2025-07-14",
+      "end": "2026-07-13"
+    },
+    {
+      "line": 8,
+      "building": "B",
+      "unit": "108",
+      "status": "occupied",
+      "market_cents": 280000,
+      "lease_cents": 257500,
+      "adjustment_cents": 0,
+      "start": "2026-01-15",
+      "end": "2027-01-14"
+    },
+    {
+      "line": 9,
+      "building": "A",
+      "unit": "109",
+      "status": "occupied",
+      "market_cents": 270000,
+      "lease_cents": 247500,
+      "adjustment_cents": 0,
+      "start": "2025-11-26",
+      "end": "2026-11-25"
+    },
+    {
+      "line": 10,
+      "building": "B",
+      "unit": "110",
+      "status": "occupied",
+      "market_cents": 140000,
+      "lease_cents": 132500,
+      "adjustment_cents": 0,
+      "start": "2026-02-02",
+      "end": "2027-02-01"
+    },
+    {
+      "line": 11,
+      "building": "A",
+      "unit": "111",
+      "status": "occupied",
+      "market_cents": 130000,
+      "lease_cents": 122500,
+      "adjustment_cents": 0,
+      "start": "2025-06-10",
+      "end": "2026-06-09"
+    },
+    {
+      "line": 12,
+      "building": "B",
+      "unit": "112",
+      "status": "occupied",
+      "market_cents": 240000,
+      "lease_cents": 220000,
+      "adjustment_cents": 0,
+      "start": "2026-01-30",
+      "end": "2027-01-29"
+    },
+    {
+      "line": 13,
+      "building": "A",
+      "unit": "113",
+      "status": "occupied",
+      "market_cents": 120000,
+      "lease_cents": 120000,
+      "adjustment_cents": 0,
+      "start": "2025-06-08",
+      "end": "2026-06-07"
+    },
+    {
+      "line": 14,
+      "building": "B",
+      "unit": "114",
+      "status": "vacant",
+      "market_cents": 160000,
+      "lease_cents": null,
+      "adjustment_cents": 0,
+      "start": null,
+      "end": null
+    },
+    {
+      "line": 15,
+      "building": "A",
+      "unit": "115",
+      "status": "occupied",
+      "market_cents": 170000,
+      "lease_cents": 150000,
+      "adjustment_cents": 0,
+      "start": "2026-01-09",
+      "end": "2027-01-08"
+    },
+    {
+      "line": 16,
+      "building": "B",
+      "unit": "116",
+      "status": "occupied",
+      "market_cents": 190000,
+      "lease_cents": 185000,
+      "adjustment_cents": 0,
+      "start": "2025-10-28",
+      "end": "2026-10-27"
+    },
+    {
+      "line": 17,
+      "building": "A",
+      "unit": "117",
+      "status": "occupied",
+      "market_cents": 290000,
+      "lease_cents": 277500,
+      "adjustment_cents": 0,
+      "start": "2025-08-27",
+      "end": "2026-08-26"
+    }
+  ]
+}
